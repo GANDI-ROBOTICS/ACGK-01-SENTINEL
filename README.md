@@ -140,3 +140,41 @@ ACGK-01 SENTINEL represents an independent step toward exploring future humanoid
 **Model:** ACGK-01 SENTINEL  
 **Developer:** Gandi Kadarisman  
 **Development Status:** 3D Concept & Modeling
+
+
+## ACGK-01 SENTINEL — 3D Model Gallery
+
+### Overall Design
+
+| Front View | Back View |
+|---|---|
+| ![Front](02-Blender-Model/front_view.png) | ![Back](02-Blender-Model/back_view.png) |
+
+| Top View | Chest |
+|---|---|
+| ![Top](02-Blender-Model/top_view.png) | ![Chest](02-Blender-Model/chest_front.png) |
+
+### Head Development
+
+| Head Front | Head Side | Head Rear |
+|---|---|---|
+| ![Head Front](02-Blender-Model/head_front.png) | ![Head Side](02-Blender-Model/head_side.png) | ![Head Rear](02-Blender-Model/head_rear.png) |
+
+![Visor Detail](02-Blender-Model/visor_detail.png)
+
+### Mechanical Components
+
+| Component | View |
+|---|---|
+| Neck Front | ![Neck](02-Blender-Model/neck_front.png) |
+| Neck Rear | ![Neck Rear](02-Blender-Model/neck_rear.png) |
+| Waist | ![Waist](02-Blender-Model/waist_front.png) |
+| Right Arm | ![Right Arm](02-Blender-Model/right_arm.png) |
+| Right Shoulder | ![Shoulder](02-Blender-Model/right_shoulder_side.png) |
+| Right Hand | ![Right Hand](02-Blender-Model/right_hand.png) |
+| Left Hand Front | ![Left Hand](02-Blender-Model/left_hand_front.png) |
+| Left Hand Rear | ![Left Hand](02-Blender-Model/left_hand_rear.png) |
+| Leg Front | ![Leg Front](02-Blender-Model/leg_front.png) |
+| Leg Rear | ![Leg Rear](02-Blender-Model/leg_rear.png) |
+| Leg Side | ![Leg Side](02-Blender-Model/leg_side.png) |
+
