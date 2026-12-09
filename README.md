@@ -187,7 +187,7 @@ This section presents visual documentation of ACGK-01 SENTINEL development, incl
 A visual overview of the current ACGK-01 SENTINEL humanoid design.
 
 
-https://www.youtube.com/watch?v=3NYRVIPTI14
+[![ACGK-01 SENTINEL - 3D Model Demonstration](https://img.youtube.com/vi/3NYRVIPTI14/hqdefault.jpg)](https://www.youtube.com/watch?v=3NYRVIPTI14)
 
 
 *ACGK-01 SENTINEL — Overall 3D Model Demonstration*
