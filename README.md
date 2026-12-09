@@ -178,3 +178,12 @@ ACGK-01 SENTINEL represents an independent step toward exploring future humanoid
 | Leg Rear | ![Leg Rear](02-Blender-Model/leg_rear.png) |
 | Leg Side | ![Leg Side](02-Blender-Model/leg_side.png) |
 
+## Video Documentation & Development Progress
+
+This section presents visual documentation of ACGK-01 SENTINEL development, including 3D modeling, mechanical animation, and technical exploration.
+
+### 1. Overall 3D Model Demonstration
+
+A visual overview of the current ACGK-01 SENTINEL humanoid design.
+
+https://www.youtube.com/watch?v=3NYRVIPTI14
